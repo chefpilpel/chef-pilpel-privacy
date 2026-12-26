@@ -1,1 +1,1 @@
-# little-chef-privacy
+# Chef Pilpel privacy
